@@ -1,4 +1,4 @@
 {
- "dados": "{\"app\": \"EscolaERP\", \"arquivo\": \"pacotes/EscolaERP-0.1.2.zip\", \"expira_em\": \"2027-03-06\", \"minimo\": \"0.1.0\", \"notas\": [\"Leitor de AFD corrigido para Python 3.9\"], \"publicado_em\": \"2026-11-06T11:25:16\", \"sha256\": \"c80e25a27a313d3277ca83d4913ddd7788e6c3ecd92ca4f7649fbc39ab2fef02\", \"tamanho\": 70921, \"versao\": \"0.1.2\"}",
- "assinatura": "+IFC8Mr9T5DqL2oxrPS1twoX/oIwfuJsjTpgZ7JmXlCvXw+JZsv4E8fsaM2V/kmQBaApg3RVuuk7feqyMph/CQ=="
+ "dados": "{\"app\": \"EscolaERP\", \"arquivo\": \"pacotes/EscolaERP-0.1.3.zip\", \"expira_em\": \"2027-04-08\", \"minimo\": \"0.1.0\", \"notas\": [\"Controle dos computadores da aula: console do professor, extensão do Chrome e agente para Windows e Linux\", \"Firewall do Windows libera os celulares e o laboratório (8461 e 8462)\", \"Backup: duas cópias no mesmo segundo não se apagam mais\", \"AFD: arquivo no leiaute antigo avisa o motivo, em vez de ficar sem importar\", \"Correções no Windows: PDF pelo LibreOffice, certificado do celular e resposta de erro antes de ler o envio\"], \"publicado_em\": \"2026-12-09T18:15:50\", \"sha256\": \"3580bd3f5f0a2ba7395f83f95f53653ff9238c27b28e51759916140849938c9b\", \"tamanho\": 131562, \"versao\": \"0.1.3\"}",
+ "assinatura": "1kisx7hHx7GO7WOilKlTl9H0211vT74K43xpLS8Qa/udAKym8TPPVy0gwbNRiiUNPyjDKo+HxCSKSkSVZkqyDA=="
 }
